@@ -40,7 +40,6 @@ example
 
 # generated native folders
 /ios
-/android
 
 # Variables de entorno
 .env
