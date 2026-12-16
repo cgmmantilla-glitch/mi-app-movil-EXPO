@@ -46,3 +46,13 @@ example
 .env
 .env.*
 !.env.example
+
+# Variables de entorno
+.env
+backend/.env
+
+# Entorno virtual de Django
+backend/venv/
+
+__pycache__/
+*.py[cod]
